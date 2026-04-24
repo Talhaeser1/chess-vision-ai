@@ -1,0 +1,20 @@
+path: ./dataset
+train: images/train
+val:   images/val
+test:  images/test
+
+nc: 13
+names:
+  - black-bishop
+  - black-king
+  - black-knight
+  - black-pawn
+  - black-queen
+  - black-rock
+  - board
+  - white-bishop
+  - white-king
+  - white-knight
+  - white-pawn
+  - white-queen
+  - white-rock
