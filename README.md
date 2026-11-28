@@ -1,3 +1,21 @@
+# Chess Vision AI
+
+A real-time chessboard analyser for a live camera feed:
+1. YOLOv8 detects the board and corrects its perspective.
+2. YOLOv8 recognises the pieces (13 classes).
+3. The detected position is converted to FEN.
+4. Stockfish computes the best move, which is drawn as an arrow on the video.
+
+Optional features include opening the position on Lichess and rotating the board by 180°.
+
+**Technology:** Python, Ultralytics YOLOv8, OpenCV, python-chess, Stockfish.
+
+**Note:** the trained model file (`besttt.pt`) is not included in the repository.
+
+The detailed documentation below is in Turkish.
+
+---
+
 # ♟️ Chess AI Vision
 
 Kamera görüntüsünden satranç tahtasını gerçek zamanlı analiz eden, **YOLOv8** ile taşları tanıyan ve **Stockfish** motoru ile en iyi hamleyi ekranda ok olarak gösteren Python uygulaması.
